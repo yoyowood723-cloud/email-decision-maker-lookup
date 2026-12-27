@@ -16,13 +16,7 @@
 
 ## 工作流
 
-```mermaid
-flowchart LR
-    A[通用邮箱<br/>info@ / sales@] --> B[Step 1 提取域名<br/>锁定官网与国家]
-    B --> C[Step 2 挖人名<br/>官网团队页优先 · 领英补位]
-    C --> D[Step 3 拼邮箱 + 验活<br/>先查公司真实格式 · 再分级]
-    D --> E[Step 4 决策人包<br/>XLSX + 来源 + 置信度 + 使用限制]
-```
+![Email Decision Maker Lookup 四步工作流](docs/workflow.png)
 
 | 步骤 | 做什么 | 关键规则 |
 |---|---|---|
@@ -83,6 +77,8 @@ email-decision-maker-lookup/
 │   └── compliance.md               # 合规红线、验活诚信原则与风险自查清单
 ├── assets/
 │   └── usage_notice.txt            # 交付包必附《数据使用限制声明》模板
+├── docs/
+│   └── workflow.png                # 四步工作流图
 └── examples/
     ├── synthetic_demo_input.csv    # 合成演示输入（RFC 2606 保留域名，非真实客户）
     └── synthetic_demo_output.csv   # 合成演示输出（展示标准字段）
